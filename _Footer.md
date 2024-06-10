@@ -1,1 +1,1 @@
-Copyright 2000-2024
+Windows Movie Maker 11
